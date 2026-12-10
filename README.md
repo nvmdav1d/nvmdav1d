@@ -1,40 +1,44 @@
 <div align="center">
 
-# Hey, I'm David 👋
+# David
 
-**Building fast, lightweight native tools for macOS & AI-assisted workflows**
+Rust & macOS dev · 4+ years in After Effects
 
 [![GitHub](https://img.shields.io/badge/GitHub-nvmdav1d-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nvmdav1d)
-[![Featured Project](https://img.shields.io/badge/Featured-Delphin_Terminal-0071E3?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/nvmdav1d/Delphin)
+[![Delphin](https://img.shields.io/badge/Delphin-Mac_Terminal-0071E3?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/nvmdav1d/Delphin)
+[![Icarus](https://img.shields.io/badge/Icarus-Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nvmdav1d)
 
 </div>
 
 ---
 
-### What I Build
+I spend most of my time doing motion design in After Effects or building lightweight native tools for macOS in Rust. Mostly making things for my own workflow and sharing them if they turn out useful.
 
-- ⚡ **Native macOS apps** with zero Electron bloat—focused on GPU rendering, low memory footprints, and snappy UX
-- 🤖 **Developer tooling for coding agents**—making it easier for solo builders to track quotas, context windows, and multi-agent sessions
-- 🛠️ **Systems & CLI utilities** written in **Rust**
-
----
-
-### Featured Project
+### Projects
 
 <table>
   <tr>
-    <td width="100%">
-      <h3>🐬 <a href="https://github.com/nvmdav1d/Delphin">Delphin</a></h3>
-      <p><strong>A lightweight, GPU-accelerated Mac terminal built in Rust with GPUI & <code>alacritty_terminal</code>.</strong></p>
-      <p>Designed for solo developers building with CLI coding agents (Claude Code, Codex, Antigravity, Gemini CLI, OpenCode)—featuring live 5-hour quota & context-window tracking, jump-to-waiting agent shortcuts, inline GIFs/images, and a 7.9 MB native bundle.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nvmdav1d/Delphin">Delphin</a></h3>
+      <p>A 7.9 MB GPU-accelerated Mac terminal written in Rust with GPUI and <code>alacritty_terminal</code>.</p>
+      <p>Built for working with CLI coding agents (Claude Code, Codex, Antigravity, Gemini CLI, OpenCode) with live 5-hour quota timers, context bars, jump-to-waiting shortcuts, and inline GIF/image support.</p>
       <p>
         <a href="https://github.com/nvmdav1d/Delphin/releases/latest">
-          <img src="https://img.shields.io/badge/Download-macOS_ARM64-0071E3?style=flat-square&logo=apple&logoColor=white" alt="Download" />
+          <img src="https://img.shields.io/badge/Download-macOS_ARM64-0071E3?style=flat-square&logo=apple&logoColor=white" alt="Download Delphin" />
         </a>
         <a href="https://nvmdav1d.github.io/Delphin/">
-          <img src="https://img.shields.io/badge/Website-Live_Demo-111111?style=flat-square&logo=githubpages&logoColor=white" alt="Website" />
+          <img src="https://img.shields.io/badge/Website-nvmdav1d.github.io-111111?style=flat-square&logo=githubpages&logoColor=white" alt="Delphin Website" />
         </a>
-        <img src="https://img.shields.io/github/stars/nvmdav1d/Delphin?style=flat-square" alt="Stars" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nvmdav1d/Icarus">Icarus</a></h3>
+      <p>[One sentence on what Icarus is]</p>
+      <p>[A couple details on what it does or what it's built with]</p>
+      <p>
+        <a href="https://github.com/nvmdav1d/Icarus">
+          <img src="https://img.shields.io/badge/Repo-Source-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Icarus Repo" />
+        </a>
       </p>
     </td>
   </tr>
@@ -42,20 +46,9 @@
 
 ---
 
-### Tech Stack
-
-<div align="left">
+### Stack
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Metal](https://img.shields.io/badge/Metal_GPU-333333?style=for-the-badge&logo=apple&logoColor=white)
-![TOML](https://img.shields.io/badge/TOML-9C4121?style=for-the-badge&logo=toml&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nvmdav1d&show_icons=true&theme=transparent&hide_border=true&title_color=0071E3&icon_color=0071E3&text_color=888888" alt="David's GitHub Stats" />
-</div>
+![Metal](https://img.shields.io/badge/Metal-333333?style=for-the-badge&logo=apple&logoColor=white)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=00005B)
