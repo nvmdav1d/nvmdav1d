@@ -1,68 +1,31 @@
-<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 44" width="680" height="44">
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #38BDF8;
+      opacity: 0;
+    }
+    .l1 { animation: fadeCycle 9s infinite 0s; }
+    .l2 { animation: fadeCycle 9s infinite 3s; }
+    .l3 { animation: fadeCycle 9s infinite 6s; }
+    @keyframes fadeCycle {
+      0%   { opacity: 0; transform: translateY(4px); }
+      6%   { opacity: 1; transform: translateY(0); }
+      28%  { opacity: 1; transform: translateY(0); }
+      34%  { opacity: 0; transform: translateY(-4px); }
+      100% { opacity: 0; }
+    }
+  </style>
 
-<!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:1E3A8A,100:0071E3&height=220&section=header&text=David&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Rust%20%26%20macOS%20Dev%20%E2%80%A2%204%2B%20Years%20After%20Effects&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="" />
-
-<!-- Action Buttons -->
-<a href="https://github.com/nvmdav1d/Delphin">
-  <img src="https://img.shields.io/badge/Delphin-Mac_Terminal-0071E3?style=for-the-badge&logo=apple&logoColor=white" alt="Delphin" />
-</a>
-<a href="https://github.com/nvmdav1d/Icarus">
-  <img src="https://img.shields.io/badge/Icarus-Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Icarus" />
-</a>
-<a href="https://nvmdav1d.github.io/Delphin/">
-  <img src="https://img.shields.io/badge/Live_Site-nvmdav1d.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
-</a>
-
-</div>
-
-<br/>
-
-### Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nvmdav1d/Delphin">Delphin</a></h3>
-      <p>A 7.9 MB GPU-accelerated Mac terminal written in Rust with GPUI and <code>alacritty_terminal</code>.</p>
-      <p>Built for working with CLI coding agents (Claude Code, Codex, Antigravity, Gemini CLI, OpenCode) with live 5-hour quota timers, context bars, jump-to-waiting shortcuts, and inline GIF/image support.</p>
-      <p>
-        <a href="https://github.com/nvmdav1d/Delphin/releases/latest">
-          <img src="https://img.shields.io/badge/Download-macOS_ARM64-0071E3?style=flat-square&logo=apple&logoColor=white" alt="Download Delphin" />
-        </a>
-        <a href="https://nvmdav1d.github.io/Delphin/">
-          <img src="https://img.shields.io/badge/Website-Docs_%26_Demo-111827?style=flat-square&logo=githubpages&logoColor=white" alt="Delphin Website" />
-        </a>
-        <img src="https://img.shields.io/github/stars/nvmdav1d/Delphin?style=flat-square&color=38BDF8" alt="Delphin Stars" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nvmdav1d/Icarus">Icarus</a></h3>
-      <p>[One sentence on what Icarus is]</p>
-      <p>[A couple details on what it does or what it's built with]</p>
-      <p>
-        <a href="https://github.com/nvmdav1d/Icarus">
-          <img src="https://img.shields.io/badge/Repo-Source-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Icarus Repo" />
-        </a>
-        <img src="https://img.shields.io/github/stars/nvmdav1d/Icarus?style=flat-square&color=A78BFA" alt="Icarus Stars" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### Stack & Tools
-
-<div align="center">
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-0D1117?style=for-the-badge&logo=apple&logoColor=white)
-![Metal](https://img.shields.io/badge/Metal_GPU-1E293B?style=for-the-badge&logo=apple&logoColor=38BDF8)
-![After Effects](https://img.shields.io/badge/After_Effects-00005B?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
-
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:1E3A8A,100:0071E3&height=110&section=footer" width="100%" alt="" />
-
-</div>
+  <text x="50%" y="27" text-anchor="middle" class="line l1">
+    replacing heavy apps with fast Rust + GPUI tools ▎
+  </text>
+  <text x="50%" y="27" text-anchor="middle" class="line l2">
+    building Delphin (terminal) &amp; Icarus (Steam launcher) ▎
+  </text>
+  <text x="50%" y="27" text-anchor="middle" class="line l3">
+    4+ years of After Effects &amp; motion design ▎
+  </text>
+</svg>
