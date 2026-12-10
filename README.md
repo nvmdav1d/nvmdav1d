@@ -1,14 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:1E3A8A,100:0071E3&height=210&section=header&text=David&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Rust%20%26%20macOS%20Dev%20%E2%80%A2%204%2B%20Years%20After%20Effects&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="David" />
-
-<!-- Live Typing Animation -->
-<a href="https://github.com/nvmdav1d">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=680&height=42&lines=building+lightweight+native+macOS+tools+in+Rust;4%2B+years+of+After+Effects+%26+motion+design;making+fast+workflows+for+CLI+coding+agents" alt="Typing animation" />
-</a>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:1E3A8A,100:0071E3&height=220&section=header&text=David&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Rust%20%26%20macOS%20Dev%20%E2%80%A2%204%2B%20Years%20After%20Effects&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="" />
 
 <!-- Action Buttons -->
 <a href="https://github.com/nvmdav1d/Delphin">
