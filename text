@@ -10,10 +10,6 @@
     .l1 { animation: fadeCycle 9s infinite 0s; }
     .l2 { animation: fadeCycle 9s infinite 3s; }
     .l3 { animation: fadeCycle 9s infinite 6s; }
-    .cursor {
-      fill: #38BDF8;
-      animation: blink 0.9s step-end infinite;
-    }
     @keyframes fadeCycle {
       0%   { opacity: 0; transform: translateY(4px); }
       6%   { opacity: 1; transform: translateY(0); }
@@ -21,18 +17,15 @@
       34%  { opacity: 0; transform: translateY(-4px); }
       100% { opacity: 0; }
     }
-    @keyframes blink {
-      50% { opacity: 0; }
-    }
   </style>
 
   <text x="50%" y="27" text-anchor="middle" class="line l1">
-    building lightweight native macOS tools in Rust ▎
+    replacing heavy apps with fast Rust + GPUI tools ▎
   </text>
   <text x="50%" y="27" text-anchor="middle" class="line l2">
-    4+ years of After Effects &amp; motion design ▎
+    building Delphin (terminal) &amp; Icarus (Steam launcher) ▎
   </text>
   <text x="50%" y="27" text-anchor="middle" class="line l3">
-    making fast workflows for CLI coding agents ▎
+    4+ years of After Effects &amp; motion design ▎
   </text>
 </svg>
