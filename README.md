@@ -1,31 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 44" width="680" height="44">
-  <style>
-    .line {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-      font-size: 16px;
-      font-weight: 500;
-      fill: #38BDF8;
-      opacity: 0;
-    }
-    .l1 { animation: fadeCycle 9s infinite 0s; }
-    .l2 { animation: fadeCycle 9s infinite 3s; }
-    .l3 { animation: fadeCycle 9s infinite 6s; }
-    @keyframes fadeCycle {
-      0%   { opacity: 0; transform: translateY(4px); }
-      6%   { opacity: 1; transform: translateY(0); }
-      28%  { opacity: 1; transform: translateY(0); }
-      34%  { opacity: 0; transform: translateY(-4px); }
-      100% { opacity: 0; }
-    }
-  </style>
+# 💫 About Me:
+Im a solo dev working to create funcitonal fast apps that will replace or help get the most out of apps you own
 
-  <text x="50%" y="27" text-anchor="middle" class="line l1">
-    replacing heavy apps with fast Rust + GPUI tools ▎
-  </text>
-  <text x="50%" y="27" text-anchor="middle" class="line l2">
-    building Delphin (terminal) &amp; Icarus (Steam launcher) ▎
-  </text>
-  <text x="50%" y="27" text-anchor="middle" class="line l3">
-    4+ years of After Effects &amp; motion design ▎
-  </text>
-</svg>
+
+# 💻 Tech Stack:
+![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=nvmdav1d&theme=maroongold&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=nvmdav1d&theme=maroongold&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=nvmdav1d&theme=maroongold&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=nvmdav1d&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
